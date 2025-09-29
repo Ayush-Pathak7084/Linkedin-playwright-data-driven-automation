@@ -1,0 +1,22 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="56.135992">
+<testsuite name="easyApplyPage.spec.ts" timestamp="2025-02-05T23:01:49.014Z" hostname="" tests="1" failures="0" skipped="0" time="54.135" errors="0">
+<testcase name="Search and Apply for Jobs with Easy Apply from Excel Data" classname="easyApplyPage.spec.ts" time="54.135">
+<system-out>
+<![CDATA[Using existing auth.json for session.
+Navigated to LinkedIn jobs page.
+[
+  { jobTitle: 'QA', State: 'United States' },
+  { jobTitle: 'SDET', State: 'United States' }
+]
+Extracted filter data: [{"jobTitle":"QA","State":"United States"},{"jobTitle":"SDET","State":"United States"}]
+Starting search for QA in United States...
+Searched for QA in United States.
+Applied for QA in United States.
+Starting search for SDET in United States...
+Searched for SDET in United States.
+Applied for SDET in United States.
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
